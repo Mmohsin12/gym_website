@@ -1,0 +1,139 @@
+/* Reset & font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* Body flex layout */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header styling */
+header {
+    height: 60px;
+    background-color: #1e1e1e;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header ul li a:hover {
+    color: #ff4b2b;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+main div {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 80%;
+}
+
+main h1 {
+    color: #ff4b2b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+main h2 {
+    color: #ff4b2b;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Membership table */
+.membership-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.membership-table th, .membership-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.membership-table th {
+    background-color: #ff4b2b;
+    color: #fff;
+}
+
+.membership-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.membership-table tr:hover {
+    background-color: #ffe6e1;
+}
+
+/* Buttons */
+button {
+    background-color: #ff4b2b;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ff2a00;
+}
+
+/* Footer */
+footer {
+    height: 50px;
+    background-color: #1e1e1e;
+    color: #fff;
+    text-align: center;
+    line-height: 50px;
+    font-size: 14px;
+}
